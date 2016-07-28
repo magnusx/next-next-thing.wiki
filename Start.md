@@ -4,7 +4,7 @@
 
 ## Structure
 
-Let's try out a couple of different things and then decide where we will put what. So, for instance, will we use Trello to track actions or the issues here? Will this wiki be seen on the Git Book page? If not, maybe that editor is for updating the actual content - doing the actual work - and this is for discussions, collaboration, and documentation. 
+There will be a kind of page tree, or table of contents, automatically in the right hand column. But maybe we should also discuss and set up a basic document structure here that reflects the project. When it comes to the difference between what goes on in GitHub versus GitBook verus ZenHub, please refer to this excellent guide!
 
 ## Subscription
 
