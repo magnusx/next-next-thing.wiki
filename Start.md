@@ -1,6 +1,6 @@
-# Welcome to the Next Next Thing Confluence Analog!
+# Welcome to the Next Next Thing Confluence!
 
-> This where we document and collaborate - or at least try to do it! :-) And maybe we will find out if this is a good enough alternative to the real deal. 
+> This is where we document and collaborate - or at least try to do it! :-) And maybe we will find out if this is a good enough alternative to the real deal. 
 
 ## Structure
 
