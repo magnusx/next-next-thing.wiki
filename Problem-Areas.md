@@ -1,0 +1,1 @@
+In which areas within a certain theme so we want to explore problems? Communications? Product development? Business Development? 
